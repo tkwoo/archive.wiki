@@ -4,10 +4,10 @@
 요약
 
 * 공간적, 시간적으로 일관성 있는 video seq 추정. fully CNN을 이용한 다양한 길이의 멀티프레임 보간법을 제안. motion interpretation 과 occlusion reasoning이 joint 모델 생성.
-  1. 입력 이미지 사이의 bi-directional optical flow를 Unet으로 계산.
-    a. 이 flow는 중간 flow를 계산하기 위해 각 시간 스텝에서 선형 결합된다.
-    b. 이 flow는 locally smooth 영역에서만 잘 동작하고
-    c. boundary 영역에서는 아티팩트를 만든다.
+  1. 입력 이미지 사이의 bi-directional optical flow를 Unet으로 계산.<br>
+    a. 이 flow는 중간 flow를 계산하기 위해 각 시간 스텝에서 선형 결합된다.<br>
+    b. 이 flow는 locally smooth 영역에서만 잘 동작하고<br>
+    c. boundary 영역에서는 아티팩트를 만든다.<br>
   2. 예측된 flow를 refine하기 위해 다른 Unet을 사용함.
   3. 2번의 unet에서는 soft visibility map을 예측한다.
 * 위 절차를 통해 두개의 이미지가 중간 프레임으로 융합됨
