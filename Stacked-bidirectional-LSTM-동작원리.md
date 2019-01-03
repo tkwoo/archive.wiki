@@ -6,7 +6,7 @@ lstm 코드는 아래와 같이 표현될 수 있습니다.
 
 그림으로 그려봤습니다.
 
-<img src="./picture/stackedLSTM.png" width=850>
+<img src="https://github.com/tkwoo/archive/blob/master/picture/stackedLSTM.png" width=850>
 
 아래를 돌려보면 더 좋습니다.
 
