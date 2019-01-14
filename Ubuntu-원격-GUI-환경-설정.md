@@ -1,3 +1,6 @@
+Computer vision 작업을 하면 이미지를 실시간으로 띄워서 볼 수 있어야 빠른 디버깅이 가능하기 때문에 ssh 만으로는 부족할 수 있음..
+원격 GUI 환경 설정을 해보자.
+
 ### Xfce4 설치
 https://igotit.tistory.com/1067
 
