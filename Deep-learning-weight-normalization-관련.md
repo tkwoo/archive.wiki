@@ -7,7 +7,7 @@ https://github.com/tkwoo/archive/wiki/Weight-Standardization
 입력이 N H W C 일때,
 gamma, beta, mean, var 의 shape 은?
 
-BN : (C,) (C,) (C,) (C,)
-LN : (N,) (N,) (N,) (N,)
-IN : (N, C) (N, C) (N, C) (N, C)
-GN : (N, C/G) (N, C/G) (N, C/G) (N, C/G) --> 이건 확실히 계산을 안해봐서 확신이 없네용.. G/C 인가..
+BN : (C,) (C,) (C,) (C,) <br>
+LN : (N,) (N,) (N,) (N,) <br>
+IN : (N, C) (N, C) (N, C) (N, C) <br>
+GN : (N, C/G) (N, C/G) (N, C/G) (N, C/G) --> 이건 확실히 계산을 안해봐서 확신이 없네용.. G/C 인가.. <br>
