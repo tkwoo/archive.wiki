@@ -1,0 +1,1 @@
+https://medium.com/huggingface/introducing-fastbert-a-simple-deep-learning-library-for-bert-models-89ff763ad384?fbclid=IwAR1wlnL98GCOP3uvN98FuDuyAKt6Xidu1FvhCWkET9FnhDHU5YtzlLa7RnA
