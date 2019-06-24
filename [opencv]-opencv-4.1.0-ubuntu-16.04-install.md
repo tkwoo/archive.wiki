@@ -82,13 +82,26 @@ https://webnautes.tistory.com/1186 <br>
  - cmake 이용
    ```
    cmake_minimum_required(VERSION 3.1)
+
+   project( toyset )
    # Enable C++11
    set(CMAKE_CXX_STANDARD 11)
    set(CMAKE_CXX_STANDARD_REQUIRED TRUE)
 
-   SET(OpenCV_DIR <OpenCV_Home_Dir>/installation/OpenCV-master/lib/cmake/opencv4)
-   SET(OpenCV_DIR /home/hp/OpenCV_installation/installation/OpenCV-master/lib/cmake/opencv4)
-   
+   find_package(OpenCV REQUIRED)
+   include_directories( ${OpenCV_INCLUDE_DIRS} )
+
+   # Take care of Qt dependencies
+   find_package(Qt5 COMPONENTS Core Gui Widgets REQUIRED)
+
+   # add required source, header, uiand resource files
+   add_executable(${PROJECT_NAME} test.cpp)
+
+   # link required libs
+   target_link_libraries(${PROJECT_NAME} Qt5::Core Qt5::Gui Qt5::Widgets ${OpenCV_LIBS})
+   target_link_libraries( ${PROJECT_NAME} ${OpenCV_LIBS} )
+   ```
+   ```
    $ mkdir build && cd build
    $ cmake ..
    $ cmake --build . --config Release
