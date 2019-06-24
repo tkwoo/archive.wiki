@@ -73,7 +73,7 @@ https://webnautes.tistory.com/1186 <br>
  - LAPACK: https://github.com/opencv/opencv/issues/9953
  - python: ccmake 로 python2 끄면 됨
  - videoio 안 됨.. python api랑 충돌..?
-
+ - binidng_gen = OFF 해야함.. 왜..?
 
 
     
