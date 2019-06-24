@@ -65,13 +65,15 @@ https://webnautes.tistory.com/1186 <br>
             -D BUILD_opencv_gpuoptflow=OFF -D BUILD_opencv_gpustereo=OFF \
             -D BUILD_opencv_gpuwarping=OFF ..
 
+    $ make -j8
+    $ sudo make install
+
 
 ### 에러 이슈
  - LAPACK: https://github.com/opencv/opencv/issues/9953
  - python: ccmake 로 python2 끄면 됨
+ - videoio 안 됨.. python api랑 충돌..?
 
-    $ make -j8
-    $ sudo make install
 
 
     
