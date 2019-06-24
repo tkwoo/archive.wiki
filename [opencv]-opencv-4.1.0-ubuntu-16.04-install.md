@@ -80,8 +80,9 @@ https://webnautes.tistory.com/1186 <br>
  - pkg-config 기본 지원 종료.. 두 가지 해결책이 있다.
  - `OPENCV_GENERATE_PKGCONFIG=ON` 으로 .pc file 생성
  - cmake 이용
-   ```cmake_minimum_required(VERSION 3.1)
-   Enable C++11
+   ```
+   cmake_minimum_required(VERSION 3.1)
+   # Enable C++11
    set(CMAKE_CXX_STANDARD 11)
    set(CMAKE_CXX_STANDARD_REQUIRED TRUE)
 
