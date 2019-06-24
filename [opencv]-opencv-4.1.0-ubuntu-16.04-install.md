@@ -46,7 +46,7 @@ https://webnautes.tistory.com/1186 <br>
             -D WITH_PYTHON3=ON \
             -D PYTHON3_EXECUTABLE=/home/mybrain/anaconda3/envs/py36/bin/python \
             -D PYTHON3_LIBRARY=/home/mybrain/anaconda3/envs/py36/lib/libpython3.6m.so.1.0 \
-            -D PYTHON3_INCLUDE_DIR=/home/mybrain/anaconda3/envs/py36/include \
+            -D PYTHON3_INCLUDE_DIR=/home/mybrain/anaconda3/envs/py36/include/python3.6m \
             -D PYTHON3_NUMPY_INCLUDE_DIRS=/home/mybrain/anaconda3/envs/py36/lib/python3.6/site-packages \
             -D PYTHON3_PACKAGES_PATH=/home/mybrain/anaconda3/envs/py36/lib/python3.6/site-packages \
             -D OPENCV_PYTHON3_INSTALL_PATH=/home/mybrain/anaconda3/envs/py36/lib/python3.6/site-packages \
