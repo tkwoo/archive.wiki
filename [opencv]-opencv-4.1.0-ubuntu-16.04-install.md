@@ -38,14 +38,19 @@ https://webnautes.tistory.com/1186 <br>
     $ cmake -D CMAKE_BUILD_TYPE=RELEASE \
             -D CMAKE_INSTALL_PREFIX=/usr/local \
             -D INSTALL_C_EXAMPLES=ON \
-            -D INSTALL_PYTHON_EXAMPLES=ON \
             -D WITH_TBB=ON \
             -D WITH_EIGEN=ON \
             -D WITH_V4L=ON \
-            -D PYTHON_EXECUTABLE=/home/mybrain/anaconda3/envs/py36/bin/python \
-            -D PYTHON_LIBRARIES=/home/mybrain/anaconda3/envs/py36/lib/libpython3.6m.so.1.0 \
-            -D PYTHON_INCLUDE_DIRS=/home/mybrain/anaconda3/envs/py36/include \
+            -D BUILD_opencv_python2=OFF \
+            -D WITH_PYTHON2=OFF \
+            -D WITH_PYTHON3=ON \
+            -D PYTHON3_EXECUTABLE=/home/mybrain/anaconda3/envs/py36/bin/python \
+            -D PYTHON3_LIBRARY=/home/mybrain/anaconda3/envs/py36/lib/libpython3.6m.so.1.0 \
+            -D PYTHON3_INCLUDE_DIR=/home/mybrain/anaconda3/envs/py36/include \
+            -D PYTHON3_NUMPY_INCLUDE_DIRS=/home/mybrain/anaconda3/envs/py36/lib/python3.6/site-packages \
+            -D PYTHON3_PACKAGES_PATH=/home/mybrain/anaconda3/envs/py36/lib/python3.6/site-packages \
             -D OPENCV_PYTHON3_INSTALL_PATH=/home/mybrain/anaconda3/envs/py36/lib/python3.6/site-packages \
+            -D INSTALL_PYTHON_EXAMPLES=ON \
             -D WITH_QT=ON \
             -D WITH_OPENGL=ON \
             -D OPENCV_EXTRA_MODULES_PATH=../../opencv_contrib-4.1.0/modules \
@@ -60,6 +65,13 @@ https://webnautes.tistory.com/1186 <br>
             -D BUILD_opencv_gpuoptflow=OFF -D BUILD_opencv_gpustereo=OFF \
             -D BUILD_opencv_gpuwarping=OFF ..
 
+
+### 에러 이슈
+ - LAPACK: https://github.com/opencv/opencv/issues/9953
+ - python: ccmake 로 python2 끄면 됨
+
+    $ make -j8
+    $ sudo make install
 
 
     
