@@ -42,8 +42,9 @@ https://webnautes.tistory.com/1186 <br>
             -D WITH_TBB=ON \
             -D WITH_EIGEN=ON \
             -D WITH_V4L=ON \
-            -D PYTHON_EXCUTABLE=/home/mybrain/anaconda3/envs/py36/bin/python \
-            -D PYTHON_LIBRARY=/home/mybrain/anaconda3/envs/py36/lib/libpython3.6m.so.1.0 \
+            -D PYTHON_EXECUTABLE=/home/mybrain/anaconda3/envs/py36/bin/python \
+            -D PYTHON_LIBRARIRES=/home/mybrain/anaconda3/envs/py36/lib/libpython3.6m.so.1.0 \
+            -D PYTHON_INCLUDE_DIRS=/home/mybrain/anaconda3/envs/py36/include \
             -D OPENCV_PYTHON3_INSTALL_PATH=/home/mybrain/anaconda3/envs/py36/lib/python3.6/site-packages \
             -D WITH_QT=ON \
             -D WITH_OPENGL=ON \
