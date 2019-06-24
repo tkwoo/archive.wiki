@@ -10,4 +10,56 @@ https://www.pyimagesearch.com/2018/08/15/how-to-install-opencv-4-on-ubuntu/ <br>
 https://www.learnopencv.com/install-opencv-4-on-ubuntu-16-04/ <br>
 https://webnautes.tistory.com/1186 <br>
 
-1. 
+### 기존 설치 버전 확인
+
+    $ pkg-config --modversion opencv
+    $ sudo find /usr/local/ -name "*opencv*" -exec rm -i {} \; # remove
+
+### dependencies
+
+    $ sudo apt-get install build-essential cmake unzip pkg-config
+    $ sudo apt-get install libjpeg-dev libpng-dev libtiff-dev libjasper-dev
+    $ sudo apt-get install libavcodec-dev libavformat-dev libswscale-dev libv4l-dev v4l-utils
+    $ sudo apt-get install libxvidcore-dev x264 #libx264-dev
+    $ sudo apt-get install libgtk-3-dev # libqt4-dev
+    $ sudo apt-get install libtbb-dev qt5-default
+    $ sudo apt-get install libatlas-base-dev gfortran
+    $ sudo apt-get install libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev 
+    $ sudo apt-get install mesa-utils libgl1-mesa-dri libgtkgl2.0-dev libgtkglext1-dev  #opengl
+    $ sudo apt-get install libgphoto2-dev libeigen3-dev libhdf5-dev doxygen
+
+
+### compile and install with contrib modules
+
+    $ cd opencv
+    $ mkdir build
+    $ cd build
+
+    $ cmake -D CMAKE_BUILD_TYPE=RELEASE \
+            -D CMAKE_INSTALL_PREFIX=/usr/local \
+            -D INSTALL_C_EXAMPLES=ON \
+            -D INSTALL_PYTHON_EXAMPLES=ON \
+            -D WITH_TBB=ON \
+            -D WITH_EIGEN=ON \
+            -D WITH_V4L=ON \
+            -D OPENCV_PYTHON_EXCUTABLE=/home/mybrain/anaconda3/envs/py36/bin/python \
+            -D PYTHON_LIBRARY=/home/mybrain/anaconda3/envs/py36/lib/libpython3.6m.so.1.0 \
+            -D OPENCV_PYTHON3_INSTALL_PATH=/home/mybrain/anaconda3/envs/py36/lib/python3.6/site-packages \
+            -D WITH_QT=ON \
+            -D WITH_OPENGL=ON \
+            -D OPENCV_EXTRA_MODULES_PATH=../../opencv_contrib-4.1.0/modules \
+            -D OPENCV_ENABLE_NONFREE=ON \
+            -D BUILD_EXAMPLES=ON \
+            -D WITH_OPENCL=OFF ..
+
+    $ cmake -D WITH_CUDA=OFF -D BUILD_opencv_gpu=OFF -D BUILD_opencv_gpuarithm=OFF \
+            -D BUILD_opencv_gpubgsegm=OFF -D BUILD_opencv_gpucodec=OFF \
+            -D BUILD_opencv_gpufeatures2d=OFF -D BUILD_opencv_gpufilters=OFF \
+            -D BUILD_opencv_gpuimgproc=OFF -D BUILD_opencv_gpulegacy=OFF \
+            -D BUILD_opencv_gpuoptflow=OFF -D BUILD_opencv_gpustereo=OFF \
+            -D BUILD_opencv_gpuwarping=OFF ..
+
+
+
+    
+
