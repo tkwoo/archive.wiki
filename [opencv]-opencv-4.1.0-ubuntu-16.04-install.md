@@ -76,5 +76,20 @@ https://webnautes.tistory.com/1186 <br>
  - binidng_gen = OFF 해야함.. 왜..?
 
 
-    
+### 4.1.0 이슈
+ - pkg-config 기본 지원 종료.. 두 가지 해결책이 있다.
+ - `OPENCV_GENERATE_PKGCONFIG=ON` 으로 .pc file 생성
+ - cmake 이용
+   ```cmake_minimum_required(VERSION 3.1)
+   Enable C++11
+   set(CMAKE_CXX_STANDARD 11)
+   set(CMAKE_CXX_STANDARD_REQUIRED TRUE)
+
+   SET(OpenCV_DIR <OpenCV_Home_Dir>/installation/OpenCV-master/lib/cmake/opencv4)
+   SET(OpenCV_DIR /home/hp/OpenCV_installation/installation/OpenCV-master/lib/cmake/opencv4)
+   
+   $ mkdir build && cd build
+   $ cmake ..
+   $ cmake --build . --config Release
+   ```
 
