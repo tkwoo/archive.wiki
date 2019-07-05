@@ -3,6 +3,9 @@ sdk docs : https://docs.nvidia.com/deeplearning/sdk/tensorrt-developer-guide/ind
 
 pytorch to trt : https://github.com/modricwang/Pytorch-Model-to-TensorRT
 
+cuda9.0에 설치하려면..
+https://devtalk.nvidia.com/default/topic/1049920/tensorrt/trouble-installing-tensorrt-5-1-rc-for-tensorflow-1-13-1/
+
 tensorrt install
 https://eehoeskrap.tistory.com/302
 
