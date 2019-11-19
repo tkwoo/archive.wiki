@@ -1,0 +1,1 @@
+https://velog.io/@wimes/AWS-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95-3-92k28oayef
