@@ -1,0 +1,1 @@
+https://github.com/Tessellate-Imaging/monk_v1/tree/master/study_roadmap/image_processing_basics?fbclid=IwAR0pO53_ux0gQZgdpASqCajtieMM6ZLie4lzRCm0yBjXg5Q0CAzCx09n19E
